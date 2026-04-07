@@ -1,0 +1,17 @@
+n_ref: 128
+domain_length: 64.0
+dt_solver: 0.01
+dt_obs_stride: 1
+
+n_sensors: 32
+noise_level: 0.05
+
+window: 12
+horizon: 50
+
+normalize: true
+
+split:
+  train: 0.7
+  val: 0.15
+  test: 0.15

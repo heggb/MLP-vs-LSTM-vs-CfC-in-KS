@@ -1,0 +1,2 @@
+train_input: clean
+test_input: noisy

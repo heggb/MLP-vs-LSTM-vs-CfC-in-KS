@@ -1,0 +1,7 @@
+name: cfc
+hidden_dim: 448
+mode: default
+mixed_memory: false
+backbone_units: 256
+backbone_layers: 2
+backbone_dropout: 0.10

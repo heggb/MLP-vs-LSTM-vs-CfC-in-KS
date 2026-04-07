@@ -1,0 +1,13 @@
+task: reconstruction
+data_config: configs/data/base.yaml
+model_config: configs/model/cfc_matched.yaml
+regime_config: configs/regime/noisy_noisy.yaml
+
+seed: 1
+batch_size: 128
+lr: 0.0003
+weight_decay: 0.0001
+max_epochs: 80
+patience: 20
+min_delta: 1e-5
+monitor_metric: relative_l2
